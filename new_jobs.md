@@ -1,5 +1,6 @@
-# 1 New DS/Analytics Jobs — USA Only — 2026-11-30 20:57 UTC
+# 2 New DS/Analytics Jobs — USA Only — 2026-12-01 09:49 UTC
 
 | # | Title | Company | Location | Source | Apply |
 |---|-------|---------|----------|--------|-------|
-| 1 | Principal Machine Learning Engineer, Ads Quality | pinterest | San Francisco, CA, US; Palo Alto, CA, US | Greenhouse | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8386360) |
+| 1 | Analytics Engineer | stripe | New York or San Francisco | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=8430938) |
+| 2 | People Data Analyst | braze | Chicago | Greenhouse | [Apply](https://job-boards.greenhouse.io/braze/jobs/8400082) |
