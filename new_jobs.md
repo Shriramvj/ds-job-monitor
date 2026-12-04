@@ -1,5 +1,5 @@
-# 1 New DS/Analytics Jobs — USA Only — 2026-12-04 16:42 UTC
+# 1 New DS/Analytics Jobs — USA Only — 2026-12-04 23:40 UTC
 
 | # | Title | Company | Location | Source | Apply |
 |---|-------|---------|----------|--------|-------|
-| 1 | Senior Lead Machine Learning Engineer | klaviyo | Palo Alto, CA | Greenhouse | [Apply](https://www.klaviyo.com/careers/jobs/8215589003?gh_jid=8215589003) |
+| 1 | Staff Engineer, ML Platform | stripe | San Francisco, Seattle, New York City | Greenhouse | [Apply](https://stripe.com/jobs/search?gh_jid=7939868) |
