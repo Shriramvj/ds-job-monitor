@@ -1,8 +1,10 @@
-# 4 New DS/Analytics Jobs — USA Only — 2026-12-03 09:56 UTC
+# 6 New DS/Analytics Jobs — USA Only — 2026-12-04 07:05 UTC
 
 | # | Title | Company | Location | Source | Apply |
 |---|-------|---------|----------|--------|-------|
-| 1 | Machine Learning Engineer | reddit | San Francisco, CA | Greenhouse | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8433778) |
-| 2 | Principal Engineer - Data Infrastructure   | klaviyo | Boston, MA | Greenhouse | [Apply](https://www.klaviyo.com/careers/jobs/8222320003?gh_jid=8222320003) |
-| 3 | Principal Engineer - Data Infrastructure   | klaviyo | Boston, MA | Greenhouse | [Apply](https://www.klaviyo.com/careers/jobs/8222267003?gh_jid=8222267003) |
-| 4 | Staff Machine Learning Engineer, AI Platform | airbnb | United States | Greenhouse | [Apply](https://careers.airbnb.com/positions/8412761?gh_jid=8412761) |
+| 1 | Data Science Manager II, Content | pinterest | San Francisco, CA, US; Remote, US | Greenhouse | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8414600) |
+| 2 | Data Science Manager II, Search Quality & Intelligence | pinterest | San Francisco, CA, US; Remote, US | Greenhouse | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8384746) |
+| 3 | Manager, Data Science - Marketplace Intelligence & Forecasting (Inference) | airbnb | Remote - USA | Greenhouse | [Apply](https://careers.airbnb.com/positions/8393942?gh_jid=8393942) |
+| 4 | Senior Data Platform Engineer | komodohealth | San Francisco, CA | Greenhouse | [Apply](https://job-boards.greenhouse.io/komodohealth/jobs/8970672002) |
+| 5 | Senior Data Scientist, Platform | coinbase | Remote - USA | Greenhouse | [Apply](https://www.coinbase.com/careers/positions/8338184?gh_jid=8338184) |
+| 6 | Senior Financial Analyst | okta | San Francisco, CA, United States | Greenhouse | [Apply](https://www.okta.com/company/careers/opportunity/8438710?gh_jid=8438710) |
