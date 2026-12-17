@@ -1,6 +1,6 @@
-# 2 New DS/Analytics Jobs — USA Only — 2026-12-17 19:36 UTC
+# 2 New DS/Analytics Jobs — USA Only — 2026-12-17 23:26 UTC
 
 | # | Title | Company | Location | Source | Apply |
 |---|-------|---------|----------|--------|-------|
-| 1 | Sales Financial Analyst II  | pinterest | San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US | Greenhouse | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8474621) |
-| 2 | Senior Applied Scientist | samsara | Remote - DC; Remote - NYC; Remote - SF Bay Area | Greenhouse | [Apply](https://www.samsara.com/company/careers/roles/8430045?gh_jid=8430045) |
+| 1 | Staff Data Scientist, Rider Experience | lyft | San Francisco, CA | Greenhouse | [Apply](https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002) |
+| 2 | Staff Data Scientist, Rider Experience | lyft | New York, NY | Greenhouse | [Apply](https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002) |
