@@ -1,8 +1,7 @@
-# 4 New DS/Analytics Jobs — USA Only — 2026-12-21 21:31 UTC
+# 3 New DS/Analytics Jobs — USA Only — 2026-12-22 03:06 UTC
 
 | # | Title | Company | Location | Source | Apply |
 |---|-------|---------|----------|--------|-------|
-| 1 | Analytics Engineer, Finance & Strategy | robinhood | Menlo Park, CA | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636) |
-| 2 | Data Science Intern, Guest & Host (PhD) | airbnb | San Francisco, CA | Greenhouse | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| 3 | Payments Pricing Analyst II [Mid-Market/Enterprise] | toast | Remote, US | Greenhouse | [Apply](https://careers.toasttab.com/jobs?gh_jid=8406780) |
-| 4 | Senior Data Scientist, Brokerage | robinhood | Menlo Park, CA; New York, NY | Greenhouse | [Apply](https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577) |
+| 1 | Senior Revenue Operations Analyst- Strategy & Planning | brex | San Francisco, California, United States | Greenhouse | [Apply](https://www.brex.com/careers/8996086002?gh_jid=8996086002) |
+| 2 | Senior Revenue Operations Analyst- Strategy & Planning | brex | New York, New York, United States | Greenhouse | [Apply](https://www.brex.com/careers/8995856002?gh_jid=8995856002) |
+| 3 | Senior Revenue Operations Analyst- Strategy & Planning | brex | Seattle, Washington, United States | Greenhouse | [Apply](https://www.brex.com/careers/8996095002?gh_jid=8996095002) |
